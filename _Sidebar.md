@@ -4,4 +4,5 @@ Regions
 - Mars CA-F
 - Pluto
 - Saturn
+- Astro
 ---
