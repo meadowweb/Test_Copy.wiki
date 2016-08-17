@@ -1,4 +1,4 @@
-h1>Registration</h1>
+<h1>Registration</h1>
 <h2> Step 1: Register for Online Access </h2>
 <br>
 #Finance Lable# customers, you can easily manage your account online from your desktop, tablet or smartphone. to register, you'll need:
