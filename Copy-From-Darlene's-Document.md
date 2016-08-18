@@ -8,6 +8,7 @@ Please enter your account information.
 --error-- Invalid information entered.
 <button type=”button”> Cancel</button>
 <button type=”button”> Verify</button>
-Are you already registered? Click here to 
-<a href="url">login</a>.
+Are you already registered? Click here to <a href="url">login</a>.
+<p>
 <a href="url">Support</a>
+</p>
