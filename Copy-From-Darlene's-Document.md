@@ -1,14 +1,13 @@
 New User? 
-<link> Register Here 
+<a href="url">Register Here </a>
 <p> 
-<h1> Registration
-</h1>
+<h1> Registration</h1>
 Please enter your account information.
 <label> Account Number
-<ttip> Please enter the last eight digits of your account number. You can find your account number on your invoice.
-<error> Invalid information entered.
+--ttip-- Please enter the last eight digits of your account number. You can find your account number on your invoice.
+--error-- Invalid information entered.
 <button type=”button”> Cancel</button>
 <button type=”button”> Verify</button>
 Are you already registered? Click here to 
-<link> login.
-<link> Support
+<a href="url">login</a>.
+<a href="url">Support</a>
