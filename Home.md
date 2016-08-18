@@ -4,8 +4,8 @@ This will describe the Copy Revision Process including regional updates.
 
 ---
 <h3>Section:</h3>
-- Registration<BR>
-- Login<br>
+- 1. Registration<BR>
+- 2. Login<br>
 - Acct History<br>
   + Statements<br>
   + Trans History<br>
