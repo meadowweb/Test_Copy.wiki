@@ -2,7 +2,7 @@
 
 This will describe the Copy Revision Process including regional updates.<br>
 Entry title Format follows this pattern:<br>
-Section.Region.PageNbr
+Section.Region.PageNbr  (i.e. 1.2.1 is CA English Registration Page 1)
 
 ---
 <h3>Section:</h3>
