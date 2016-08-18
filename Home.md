@@ -1,7 +1,7 @@
 <h1>Welcome to the Test_Copy wiki!</h1>
 
-This will describe the Copy Revision Process including regional updates.
-Entry title Format follows this pattern:
+This will describe the Copy Revision Process including regional updates.<br>
+Entry title Format follows this pattern:<br>
 Section.Region.PageNbr
 
 ---
