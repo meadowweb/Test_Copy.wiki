@@ -11,6 +11,7 @@ Please enter your account information.
 <br>
 <button type=”button”> Cancel</button>
 <button type=”button”> Verify</button>
+<br><br>
 Are you already registered? Click here to <a href="url">login</a>.
 <br><br>
 <a href="url">Support</a>
