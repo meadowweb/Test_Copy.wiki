@@ -8,4 +8,3 @@ Regions
 - IN    Region 7
 - MX    Region 8
 - Bless Region 9
-***
