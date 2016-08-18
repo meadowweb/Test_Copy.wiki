@@ -1,6 +1,8 @@
 <h1>Welcome to the Test_Copy wiki!</h1>
 
 This will describe the Copy Revision Process including regional updates.
+Entry title Format follows this pattern:
+Section.Region.PageNbr
 
 ---
 <h3>Section:</h3>
