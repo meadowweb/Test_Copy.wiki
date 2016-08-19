@@ -3,6 +3,7 @@ New User?
 <p> 
 <h1> Registration</h1>
 Please enter your account information.
+<br>
 --label-- Account Number
 <br><br>
 --ttip-- Please enter the last eight digits of your account number. You can find your account number on your invoice.
